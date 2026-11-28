@@ -41,6 +41,7 @@ int main() {
 			break;
 		}
 	}
+	cout << "TEST branch nii";
 }
 void Add(vector<unique_ptr<SmartDevice>> &d) {
 	string id;
