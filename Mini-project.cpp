@@ -41,6 +41,7 @@ int main() {
 			break;
 		}
 	}
+	cout << "BranchT test oki ne";
 }
 void Add(vector<unique_ptr<SmartDevice>> &d) {
 	string id;
